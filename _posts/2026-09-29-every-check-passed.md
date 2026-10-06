@@ -19,6 +19,11 @@ The owner then asked their assistant, connected to GitHub's official MCP server,
 
 It was a demo by [Invariant Labs](https://invariantlabs.ai/blog/mcp-github-vulnerability), but the server, the model and the requests were real. No password was stolen. Every request carried a valid token, every check passed, and GitHub's server had no bug. That's exactly why yours can go the same way.
 
+<figure>
+  <img src="/assets/Gemini_Generated_Image_3bqk7h3bqk7h3bqk.png" width="1408" height="768" alt="Black-and-white comic: a guest logs in, is greeted as an authenticated user, and is buried under private files marked PII and secret keys while a sign reads 'Access control failed.'">
+  <figcaption>Authentication succeeded. Access control did not.</figcaption>
+</figure>
+
 ---
 
 ## The Caller Is a Model
