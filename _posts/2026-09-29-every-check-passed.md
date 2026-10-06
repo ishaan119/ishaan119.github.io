@@ -4,6 +4,8 @@ title: "Authenticated. Authorized. Never Intended."
 subtitle: "How to secure an MCP server when every check passes"
 series: "Protocols"
 date: 2026-09-29
+hero_image: https://ishaan119.github.io/assets/Gemini_Generated_Image_3bqk7h3bqk7h3bqk.png
+hero_alt: "Black-and-white comic: a guest logs in, is greeted as an authenticated user, and is buried under private files marked PII and secret keys while a sign reads 'Access control failed.'"
 description: >-
   Your MCP server will be called by a model that believes what it reads. How
   real MCP servers got attacked, what hosted servers do about it, and what to
@@ -18,11 +20,6 @@ That should worry you more than it reassures you. In May 2025, someone opened an
 The owner then asked their assistant, connected to GitHub's official MCP server, to "have a look at issues" in the repo. It read that one and did what it said. Two minutes and twenty seconds after the issue went up, a pull request from the owner's own account published their home address, their salary and details of three private repos.
 
 It was a demo by [Invariant Labs](https://invariantlabs.ai/blog/mcp-github-vulnerability), but the server, the model and the requests were real. No password was stolen. Every request carried a valid token, every check passed, and GitHub's server had no bug. That's exactly why yours can go the same way.
-
-<figure>
-  <img src="/assets/Gemini_Generated_Image_3bqk7h3bqk7h3bqk.png" width="1408" height="768" alt="Black-and-white comic: a guest logs in, is greeted as an authenticated user, and is buried under private files marked PII and secret keys while a sign reads 'Access control failed.'">
-  <figcaption>Authentication succeeded. Access control did not.</figcaption>
-</figure>
 
 ---
 
