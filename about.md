@@ -145,6 +145,11 @@ from its files through fine-tuning to production serving:
 - [Authenticated. Authorized. Never Intended.]({{ '/every-check-passed/' | relative_url }}) — why valid
   tokens do not prove intent, and four boundaries that hold when a model is steered.
 
+**Agents** — assigning decisions to the right layer:
+
+- [Decision Models Are Classifiers, Not Judges]({{ '/ask-the-small-model-first/' | relative_url }})
+  — use a decision model for classification with known labels; send judgment somewhere else.
+
 **Agentic Coding** — what actually works when you build software with agents:
 
 - [Stop Prompting. Start Engineering.]({{ '/stop-prompting-start-engineering/' | relative_url }})

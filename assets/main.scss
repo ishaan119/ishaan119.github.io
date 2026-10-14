@@ -327,8 +327,10 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .chip[data-filter="agentic-coding"] { --tint: var(--accent-4); }
 .chip[data-filter="llm-internals"]  { --tint: var(--accent); }
 .chip[data-filter="protocols"]      { --tint: var(--accent-3); }
+.chip[data-filter="agents"]         { --tint: var(--accent-2); }
 .chip[data-filter="engineering-practice"] { --tint: var(--accent-5); }
 .chip[data-filter="all"]            { --tint: var(--accent-2); }
+
 
 .chip:hover {
   color: var(--tint);
@@ -364,6 +366,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .card-item[data-series="agentic-coding"] { --tint: var(--accent-4); }
 .card-item[data-series="llm-internals"]  { --tint: var(--accent); }
 .card-item[data-series="protocols"]      { --tint: var(--accent-3); }
+.card-item[data-series="agents"]         { --tint: var(--accent-2); }
 .card-item[data-series="engineering-practice"] { --tint: var(--accent-5); }
 
 .card {
@@ -513,6 +516,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .post-nav[data-series="llm-internals"]  { --tint: var(--accent); }
 .post[data-series="protocols"],
 .post-nav[data-series="protocols"]      { --tint: var(--accent-3); }
+.post[data-series="agents"],
+.post-nav[data-series="agents"]         { --tint: var(--accent-2); }
 .post[data-series="engineering-practice"],
 .post-nav[data-series="engineering-practice"] { --tint: var(--accent-5); }
 
