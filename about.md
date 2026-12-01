@@ -136,6 +136,11 @@ from its files through fine-tuning to production serving:
 - [Serving the Model]({{ '/serving-the-model/' | relative_url }})
   — why the naive server was slow, and a measured 38× gap after fixing it.
 
+A follow-up on the GPU underneath:
+
+- [Two Models, One GPU]({{ '/two-models-one-gpu/' | relative_url }})
+  — what GPU utilization misses, and how hardware slices let two models share one GPU.
+
 **Protocols** — how agents talk to tools, and to each other:
 
 - [MCP Demystified]({{ '/mcp-demystified/' | relative_url }}) — JSON-RPC over stdio,
